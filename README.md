@@ -8,6 +8,15 @@ I study networks and cybersecurity at CY Tech and work in Industry 4.0. This is 
 
 [Explore the archive](docs/catalog.json) · [LinkedIn](https://www.linkedin.com/in/euloge-junior-mabiala) · [Contact](mailto:mabialaeulogejunior@gmail.com)
 
+## Product gallery
+
+Real interface previews from project documentation. Each product has its own visual identity.
+
+<table>
+<tr><td width="50%"><a href="https://cv-adaptateur-v-2.vercel.app"><img src="assets/showcase-matchcv.svg" alt="MatchCV application workspace" width="100%"></a><br><b>MatchCV V2</b> · Private source · Recruitment AI</td><td width="50%"><a href="https://github.com/eulogep/c-tech-archives"><img src="https://raw.githubusercontent.com/eulogep/c-tech-archives/main/docs/assets/dashboard-dark.webp" alt="C-Tech Archives dashboard" width="100%"></a><br><b>C-Tech Archives</b> · Document integrity</td></tr>
+<tr><td><a href="https://github.com/eulogep/Engineer-Learning-OS"><img src="https://raw.githubusercontent.com/eulogep/Engineer-Learning-OS/main/public/screenshots/dashboard.png" alt="Engineer Learning OS dashboard" width="100%"></a><br><b>Engineer Learning OS</b> · Learning systems</td><td><a href="https://github.com/eulogep/Euloge-tv"><img src="https://raw.githubusercontent.com/eulogep/Euloge-tv/main/docs/mjtv-interface-preview.png" alt="MJTV desktop interface" width="100%"></a><br><b>MJTV</b> · Media experience</td></tr>
+</table>
+
 ## The exhibition / Selected work
 
 | | Project | What I explore |
