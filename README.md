@@ -1,109 +1,76 @@
-<div align="center">
+<img src="./assets/editorial-cover.svg" width="100%" alt="Euloge Mabiala — Software, intelligence and systems" />
 
-<img src="./assets/terminal-hero.svg" width="100%" alt="Euloge Mabiala — Software Engineering, AI and Automation" />
+**Engineering apprentice in Industry 4.0 · Networks & Cybersecurity student · Independent product builder**
 
-# Euloge Junior Mabiala
+[LinkedIn](https://www.linkedin.com/in/euloge-junior-mabiala) / [Email](mailto:mabialaeulogejunior@gmail.com) / [Repository index](https://github.com/eulogep?tab=repositories)
 
-**AI Systems Builder · Software Engineering · Cybersecurity**
+## 01 / A little about me
 
-I build software around real problems — from intelligent document workflows to learning systems and interactive products.
+I started building software because I kept encountering problems that existing tools didn't solve the way I needed. A repetitive job search became MatchCV. The difficulty of measuring what I actually understood became Engineer Learning OS.
 
-[Explore my work](#selected-engineering-projects) · [All repositories](https://github.com/eulogep?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/euloge-junior-mabiala)
+Today I study networks and cybersecurity at CY Cergy Paris Université / CY Tech and work as an Industry 4.0 project management apprentice at Soufflet Malt. My personal work explores applied AI, automation, secure software and digital products.
 
-</div>
+## 02 / Selected work
 
-## About me
+### Engineer Learning OS — Learning through evidence
 
-I am pursuing a degree in networks and cybersecurity while working on Industry 4.0 projects as an apprentice. My interests sit at the intersection of software engineering, applied AI, automation and secure systems.
+<a href="https://github.com/eulogep/Engineer-Learning-OS"><img src="https://raw.githubusercontent.com/eulogep/Engineer-Learning-OS/main/public/media/presentation-poster.jpg" width="100%" alt="Engineer Learning OS presentation" /></a>
 
-I care about the entire lifecycle: understanding the problem, designing the architecture, building the product, testing its behavior and learning from its limitations.
+A local-first learning environment that connects course documents, exercises, competency evidence and AI tutoring.
 
-## Selected engineering projects
+**Explore:** [Repository](https://github.com/eulogep/Engineer-Learning-OS) · [Application](https://daily-english-mission-ten.vercel.app) · [Presentation](https://daily-english-mission-ten.vercel.app/presentation)
 
-### 01 — Engineer Learning OS
+<sub>Next.js / TypeScript / IndexedDB / MCP</sub>
 
-<a href="https://github.com/eulogep/Engineer-Learning-OS"><img src="./assets/card-engineer-learning-os-wide.svg" width="100%" alt="Engineer Learning OS" /></a>
+### MatchCV — Less repetition, better applications
 
-A local-first learning workspace designed around evidence of mastery rather than completion percentages. It combines document-grounded exercises, skill tracking and AI tutor integration.
+Built from my own experience applying for apprenticeships. The public V1 combines keyword-based CV matching, LLM-assisted rewriting, provider fallback and PDF export. Its matching score is an estimate, not a hiring prediction.
 
-**Engineering focus:** local persistence, evidence-based assessment, agent interoperability.
+**Explore:** [Public V1](https://github.com/eulogep/cv-adaptateur-v.1) · [V1 application](https://cv-adaptateur-v-1.vercel.app)
 
-`Next.js` · `TypeScript` · `IndexedDB` · `MCP`
+<sub>Python / FastAPI / React / LLMs</sub>
 
-[Source code](https://github.com/eulogep/Engineer-Learning-OS) · [Demo](https://daily-english-mission-ten.vercel.app) · [Video presentation](https://daily-english-mission-ten.vercel.app/presentation)
+### Euloge Arcade — Play is a product, too
 
-### 02 — MatchCV
+<a href="https://github.com/eulogep/Euloge-Arcade"><img src="https://raw.githubusercontent.com/eulogep/Euloge-Arcade/main/docs/screenshots/home.jpg" width="100%" alt="Euloge Arcade game catalog" /></a>
 
-An application born from my own job search. It compares a CV with a job description, estimates keyword alignment, adapts application documents and exports PDFs.
+A browser gaming platform exploring instant play, game discovery, progression, responsive design and authorized distribution.
 
-**Engineering focus:** deterministic scoring alongside LLM generation, provider fallback and API design. The score is a heuristic, not a guarantee of recruiter decisions.
+**Explore:** [Repository, screenshots and documentation](https://github.com/eulogep/Euloge-Arcade)
 
-`Python` · `FastAPI` · `React` · `LLM integration`
+<sub>React / TypeScript / Supabase / Tailwind CSS</sub>
 
-[Source code — public V1](https://github.com/eulogep/cv-adaptateur-v.1) · [V1 demo](https://cv-adaptateur-v-1.vercel.app)
+## 03 / The workshop
 
-### 03 — Euloge Arcade
-
-<a href="https://github.com/eulogep/Euloge-Arcade"><img src="https://raw.githubusercontent.com/eulogep/Euloge-Arcade/main/docs/screenshots/home.jpg" width="100%" alt="Euloge Arcade home screen" /></a>
-
-A browser gaming platform with a discoverable catalog, player progression and an emphasis on authorized game distribution.
-
-**Engineering focus:** product UX, guest and authenticated state, performance and access control.
-
-`React` · `TypeScript` · `Supabase` · `Tailwind CSS`
-
-[Source code and screenshots](https://github.com/eulogep/Euloge-Arcade)
-
-### 04 — Industrial maintenance analytics
-
-An educational data application for importing, cleaning and visualizing equipment maintenance records.
-
-**Engineering focus:** data pipelines, SQL queries and accessible business dashboards.
-
-`Python` · `Pandas` · `Flask` · `SQLite`
-
-[Source code](https://github.com/eulogep/Outil-d-Analyse-de-Donn-es-de-Maintenance)
-
-## More from the lab
-
-| Project | Engineering focus |
+| Field | Selected repositories |
 | --- | --- |
-| [Adaptive Learning API](https://github.com/eulogep/Plateforme-d-Apprentissage-Adaptatif) | FastAPI, Random Forest, simulated learning experiments |
-| [Intelligent Digital Binder](https://github.com/eulogep/classeur-numerique-intelligent) | OCR, document classification, hybrid storage |
-| [IP Geolocation App](https://github.com/eulogep/IP-Geolocation-App) | Network data enrichment and visualization |
-| [NotebookLM Pipeline](https://github.com/eulogep/Agent-notebooklm) | Python research and editorial automation |
-| [Application Automation](https://github.com/eulogep/Automatisation-de-Candidatures-pour-Alternance) | Repetitive workflow automation |
+| Applied machine learning | [Adaptive Learning API](https://github.com/eulogep/Plateforme-d-Apprentissage-Adaptatif) |
+| Industrial data | [Maintenance Analytics](https://github.com/eulogep/Outil-d-Analyse-de-Donn-es-de-Maintenance) |
+| Document engineering | [Intelligent Digital Binder](https://github.com/eulogep/classeur-numerique-intelligent) |
+| Networks | [IP Geolocation](https://github.com/eulogep/IP-Geolocation-App) |
+| AI workflows | [NotebookLM Pipeline](https://github.com/eulogep/Agent-notebooklm) |
+| Automation | [Application Workflows](https://github.com/eulogep/Automatisation-de-Candidatures-pour-Alternance) |
 
-## Engineering toolkit
+These projects span educational experiments, prototypes and product development. Consult each repository for its actual scope, setup and limitations.
 
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,c,react,nextjs,nodejs,express,postgres,mongodb,sqlite,docker,git,github,linux&perline=8" alt="Programming languages, frameworks, databases and engineering tools" />
+## 04 / Tools of the trade
 
-## How I approach systems
+**Software:** Python, TypeScript, JavaScript, Java, C, React, Next.js, FastAPI
 
-```text
-Problem → Requirements → Architecture → Implementation
-   ↑                                         ↓
-Feedback ← Evaluation ← Observability ← Verification
-```
+**Data & infrastructure:** SQL, PostgreSQL, SQLite, Supabase, Git, Docker, Linux
 
-- **Evidence before claims:** distinguish implemented behavior, experiments and planned features.
-- **One source of truth:** make data ownership and transformations explicit.
-- **Human oversight:** keep consequential AI decisions reviewable.
-- **Security by design:** consider permissions, privacy and failure modes early.
-- **Continuous improvement:** document decisions, test assumptions and preserve rollback paths.
+**Exploration:** machine learning, LLM orchestration, MCP, observability, network security
 
-## Current direction
+## 05 / Working principles
 
-Applied AI and agent orchestration, networks and cybersecurity, industrial data systems, and building useful products with measurable outcomes.
-
-Some repositories are experiments or educational prototypes; others are product projects. Their individual documentation is the best place to inspect scope, limitations and setup.
+- Start with the problem, not the technology.
+- Make data provenance and system boundaries explicit.
+- Separate measured results from assumptions.
+- Keep consequential AI decisions reviewable.
+- Build for testing, documentation and recovery.
 
 ---
 
-<div align="center">
+**Always learning. Always building.**
 
-[GitHub](https://github.com/eulogep) · [LinkedIn](https://www.linkedin.com/in/euloge-junior-mabiala) · [Email](mailto:mabialaeulogejunior@gmail.com)
-
-<img src="./assets/footer-terminal.svg" width="100%" alt="Ideas to code to impact" />
-
-</div>
+[Explore all repositories →](https://github.com/eulogep?tab=repositories)
