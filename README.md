@@ -35,6 +35,25 @@ I study networks and cybersecurity at CY Tech and work in Industry 4.0. This is 
 
 **Creative automation** — [NotebookLM Pipeline](https://github.com/eulogep/Agent-notebooklm) · [AlgoLens](https://github.com/eulogep/Algogen)
 
+## Behind the scenes / Private Lab
+
+Not everything I build is open source. These selected projects illustrate work beyond the public repositories. Source code remains private.
+
+| Project | Product focus |
+|---|---|
+| **MatchCV — next generation** | AI-assisted application tailoring, evidence-based CV matching and application tracking. [Product preview](https://cv-adaptateur-v-2.vercel.app) |
+| **Residence Hub** | Multi-residence community platform for student ideas, voting and collective activities. |
+| **BISO** | Local restaurant discovery, digital menus and ordering experiences. [Product preview](https://biso-restaurant.eulogejunior.chatgpt.site) |
+| **Maurritz Market** | Local merchant and product discovery marketplace; prototype. |
+| **CyberSentinel AI** | Experimental network monitoring and AI-assisted threat analysis. |
+| **Smart Digital Binder 2.0** | OCR, document classification and intelligent retrieval. |
+| **Euloge Cloud** | Multi-application infrastructure and security-oriented deployment policies. |
+| **Atlas Media Vault** | Local-first media library with provenance tracking for authorized content. |
+| **SemantiX402** | Experimental fact-checking API and agent micropayment integration. |
+| **AlterPilot Evolution** | Independent adaptation of an existing application automation project; human approval before external actions. |
+
+Descriptions reflect project documentation, not independently verified production readiness. Private source, internal documentation and configuration are not published here.
+
 ## The archive
 
 The [public repository catalog](docs/catalog.json) includes experiments, early versions, empty repositories and third-party resources. Inclusion is not a claim of original authorship or production readiness.
