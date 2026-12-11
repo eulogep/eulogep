@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">Démonstration du parcours BISO</title>
+  <desc id="desc">Une animation présente les cinq étapes de la découverte d’un restaurant jusqu’au suivi de la commande.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#17110d"/>
+      <stop offset="1" stop-color="#0d1816"/>
+    </linearGradient>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#b94222"/>
+      <stop offset=".5" stop-color="#e7a22b"/>
+      <stop offset="1" stop-color="#168f87"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .card { animation: card 5s ease-in-out infinite; }
+      .c2 { animation-delay: -4s; } .c3 { animation-delay: -3s; }
+      .c4 { animation-delay: -2s; } .c5 { animation-delay: -1s; }
+      .dash { animation: dash 6s linear infinite; }
+      @keyframes card { 0%, 15% { transform: translateY(-7px); } 22%, 100% { transform: translateY(0); } }
+      @keyframes dash { to { stroke-dashoffset: -100; } }
+      @media (prefers-reduced-motion: reduce) {
+        .card, .dash { animation: none; }
+        .traveler { display: none; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="330" rx="26" fill="url(#panel)"/>
+  <text x="600" y="54" text-anchor="middle" fill="#fff8ee" font-family="Georgia, serif" font-size="30" font-weight="700">Une commande BISO, simplement</text>
+  <text x="600" y="82" text-anchor="middle" fill="#a99d91" font-family="Arial, sans-serif" font-size="14" letter-spacing="2">DE LA DÉCOUVERTE À LA TABLE</text>
+
+  <path class="dash" d="M125 179H1075" fill="none" stroke="url(#flow)" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 10"/>
+  <circle class="traveler" r="8" fill="#fff8ee" filter="url(#glow)">
+    <animateMotion dur="6s" repeatCount="indefinite" path="M125 179H1075"/>
+  </circle>
+
+  <g class="card" transform="translate(52 116)">
+    <rect width="150" height="126" rx="18" fill="#211914" stroke="#5a4030"/>
+    <circle cx="75" cy="45" r="24" fill="#b94222"/>
+    <path d="m65 45 7 7 14-17" fill="none" stroke="#fff8ee" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="75" y="91" text-anchor="middle" fill="#fff8ee" font-family="Arial" font-size="14" font-weight="700">DÉCOUVRIR</text>
+    <text x="75" y="111" text-anchor="middle" fill="#9f9288" font-family="Arial" font-size="11">un restaurant</text>
+  </g>
+  <g class="card c2" transform="translate(288 116)">
+    <rect width="150" height="126" rx="18" fill="#211914" stroke="#5a4030"/>
+    <circle cx="75" cy="45" r="24" fill="#d27e20"/>
+    <path d="M64 35h22v21H64zm4 6h14m-14 6h10" fill="none" stroke="#120e0b" stroke-width="3" stroke-linecap="round"/>
+    <text x="75" y="91" text-anchor="middle" fill="#fff8ee" font-family="Arial" font-size="14" font-weight="700">CHOISIR</text>
+    <text x="75" y="111" text-anchor="middle" fill="#9f9288" font-family="Arial" font-size="11">son plat</text>
+  </g>
+  <g class="card c3" transform="translate(525 116)">
+    <rect width="150" height="126" rx="18" fill="#211914" stroke="#5a4030"/>
+    <circle cx="75" cy="45" r="24" fill="#e7a22b"/>
+    <path d="M62 36h5l4 18h17l4-12H69m5 19h1m11 0h1" fill="none" stroke="#120e0b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="75" y="91" text-anchor="middle" fill="#fff8ee" font-family="Arial" font-size="14" font-weight="700">COMMANDER</text>
+    <text x="75" y="111" text-anchor="middle" fill="#9f9288" font-family="Arial" font-size="11">en quelques gestes</text>
+  </g>
+  <g class="card c4" transform="translate(762 116)">
+    <rect width="150" height="126" rx="18" fill="#211914" stroke="#315b54"/>
+    <circle cx="75" cy="45" r="24" fill="#168f87"/>
+    <path d="M75 31v16l11 7M75 67a22 22 0 1 1 0-44 22 22 0 0 1 0 44Z" fill="none" stroke="#fff8ee" stroke-width="3" stroke-linecap="round"/>
+    <text x="75" y="91" text-anchor="middle" fill="#fff8ee" font-family="Arial" font-size="14" font-weight="700">SUIVRE</text>
+    <text x="75" y="111" text-anchor="middle" fill="#9f9288" font-family="Arial" font-size="11">la préparation</text>
+  </g>
+  <g class="card c5" transform="translate(998 116)">
+    <rect width="150" height="126" rx="18" fill="#211914" stroke="#315b54"/>
+    <circle cx="75" cy="45" r="24" fill="#0f766e"/>
+    <path d="M60 42h30M64 35h22l-3 25H67zm5-7h12" fill="none" stroke="#fff8ee" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="75" y="91" text-anchor="middle" fill="#fff8ee" font-family="Arial" font-size="14" font-weight="700">SAVOURER</text>
+    <text x="75" y="111" text-anchor="middle" fill="#9f9288" font-family="Arial" font-size="11">et partager</text>
+  </g>
+
+  <text x="600" y="292" text-anchor="middle" fill="#e7a22b" font-family="Arial" font-size="13" font-weight="700" letter-spacing="2.5">BISO • LA COMMANDE LOCALE AVEC UN SUPPLÉMENT D’ÂME</text>
+</svg>

@@ -1,109 +1,60 @@
-<div align="center">
+<img src="assets/field-notes.svg" width="100%" alt="Euloge Mabiala — Ideas into systems. Six domains in an independent engineering practice." />
 
-<img src="./assets/terminal-hero.svg" width="100%" alt="Euloge Mabiala — Software Engineering, AI and Automation" />
+<p align="center"><b>Software engineering · Cybersecurity · AI · Industry 4.0</b><br>Networks and cybersecurity student at CY Tech. Industry 4.0 apprentice.<br><a href="https://www.linkedin.com/in/euloge-junior-mabiala">LinkedIn</a> · <a href="mailto:mabialaeulogejunior@gmail.com">Contact</a> · <a href="docs/catalog.json">Repository archive</a></p>
 
-# Euloge Junior Mabiala
+## 01 / The exhibition
 
-**AI Systems Builder · Software Engineering · Cybersecurity**
+**Different problems. Different interfaces. One engineering practice.**
 
-I build software around real problems — from intelligent document workflows to learning systems and interactive products.
+<table>
+<tr><td width="50%"><a href="https://cv-adaptateur-v-2.vercel.app"><img src="assets/showcase-matchcv.svg" alt="Actual MatchCV workspace" width="100%"></a><br><b>01 — MatchCV</b><br><sub>Recruitment AI · Private source</sub><br>Tailor applications without inventing experience.</td><td width="50%"><a href="https://github.com/eulogep/c-tech-archives"><img src="https://raw.githubusercontent.com/eulogep/c-tech-archives/main/docs/assets/dashboard-dark.webp" alt="C-Tech Archives dashboard" width="100%"></a><br><b>02 — C-Tech Archives</b><br><sub>Digital trust · Public source</sub><br>Document integrity and traceability.</td></tr>
+<tr><td><a href="https://github.com/eulogep/Engineer-Learning-OS"><img src="https://raw.githubusercontent.com/eulogep/Engineer-Learning-OS/main/public/screenshots/dashboard.png" alt="Engineer Learning OS dashboard" width="100%"></a><br><b>03 — Engineer Learning OS</b><br><sub>Learning systems · Public source</sub><br>Build knowledge and measure demonstrated mastery.</td><td><a href="https://github.com/eulogep/Euloge-tv"><img src="https://raw.githubusercontent.com/eulogep/Euloge-tv/main/docs/mjtv-interface-preview.png" alt="MJTV desktop interface" width="100%"></a><br><b>04 — MJTV</b><br><sub>Digital culture · Public source</sub><br>Media discovery across web and mobile.</td></tr>
+</table>
 
-[Explore my work](#selected-engineering-projects) · [All repositories](https://github.com/eulogep?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/euloge-junior-mabiala)
+<table>
+<tr><td width="50%"><a href="https://biso-restaurant.eulogejunior.chatgpt.site"><img src="assets/biso-product-flow.svg" alt="Illustrated BISO product journey, not a live screenshot" width="100%"></a><br><b>05 — BISO</b><br><sub>FoodTech · Private source · Product journey illustration</sub><br>Discover local restaurants and their menus.</td><td width="50%"><img src="assets/residence-hub-brand.svg" alt="Residence Hub brand identity" width="100%"><br><b>06 — Residence Hub</b><br><sub>Community technology · Private source · Brand artwork</sub><br>Help residents turn ideas into collective projects.</td></tr>
+</table>
 
-</div>
+## 02 / Under the interface
 
-## About me
+The work behind the pixels: security boundaries, data models, automation and verification.
 
-I am pursuing a degree in networks and cybersecurity while working on Industry 4.0 projects as an apprentice. My interests sit at the intersection of software engineering, applied AI, automation and secure systems.
+**Trust &amp; security**  
+[ECV — Eulogep Code Vault](https://github.com/eulogep/ECV-Eulogep-Code-Vault) — encrypted code vault and policy-gated MCP access (alpha, not independently audited).  
+CyberSentinel AI — experimental network monitoring and AI-assisted threat analysis (private).  
+Euloge Cloud — infrastructure and security-oriented deployment policies (private).
 
-I care about the entire lifecycle: understanding the problem, designing the architecture, building the product, testing its behavior and learning from its limitations.
+**Intelligence &amp; human potential**  
+[Corrector AI](https://github.com/eulogep/Corrector-ai) — teacher-reviewed AI-assisted assessment.  
+[Mentor Evolution](https://github.com/eulogep/Mentorbotevolution) — active recall and spaced repetition.  
+Smart Digital Binder 2.0 — OCR and document classification (private).
 
-## Selected engineering projects
+**Decentralization &amp; systems**  
+[Voting DAO](https://github.com/eulogep/dApp-Microservices-Blockchain-Voting-DAO) · [DEX Swap](https://github.com/eulogep/dex-swap-app) · [Maintenance Analytics](https://github.com/eulogep/Outil-d-Analyse-de-Donn-es-de-Maintenance)  
+SemantiX402 — experimental fact-checking and agent micropayments (private).
 
-### 01 — Engineer Learning OS
+**Creative engineering &amp; products**  
+[Video Production Kit](https://github.com/eulogep/kit-montage-video) · [Euloge Arcade](https://github.com/eulogep/Euloge-Arcade) · [AlgoLens](https://github.com/eulogep/Algogen)  
+Maurritz Market — local merchant discovery prototype (private).  
+Atlas Media Vault — local-first authorized media library with provenance (private).  
+AlterPilot Evolution — independent adaptation of an existing application automation project (private).
 
-<a href="https://github.com/eulogep/Engineer-Learning-OS"><img src="./assets/card-engineer-learning-os-wide.svg" width="100%" alt="Engineer Learning OS" /></a>
+## 03 / Field notes
 
-A local-first learning workspace designed around evidence of mastery rather than completion percentages. It combines document-grounded exercises, skill tracking and AI tutor integration.
-
-**Engineering focus:** local persistence, evidence-based assessment, agent interoperability.
-
-`Next.js` · `TypeScript` · `IndexedDB` · `MCP`
-
-[Source code](https://github.com/eulogep/Engineer-Learning-OS) · [Demo](https://daily-english-mission-ten.vercel.app) · [Video presentation](https://daily-english-mission-ten.vercel.app/presentation)
-
-### 02 — MatchCV
-
-An application born from my own job search. It compares a CV with a job description, estimates keyword alignment, adapts application documents and exports PDFs.
-
-**Engineering focus:** deterministic scoring alongside LLM generation, provider fallback and API design. The score is a heuristic, not a guarantee of recruiter decisions.
-
-`Python` · `FastAPI` · `React` · `LLM integration`
-
-[Source code — public V1](https://github.com/eulogep/cv-adaptateur-v.1) · [V1 demo](https://cv-adaptateur-v-1.vercel.app)
-
-### 03 — Euloge Arcade
-
-<a href="https://github.com/eulogep/Euloge-Arcade"><img src="https://raw.githubusercontent.com/eulogep/Euloge-Arcade/main/docs/screenshots/home.jpg" width="100%" alt="Euloge Arcade home screen" /></a>
-
-A browser gaming platform with a discoverable catalog, player progression and an emphasis on authorized game distribution.
-
-**Engineering focus:** product UX, guest and authenticated state, performance and access control.
-
-`React` · `TypeScript` · `Supabase` · `Tailwind CSS`
-
-[Source code and screenshots](https://github.com/eulogep/Euloge-Arcade)
-
-### 04 — Industrial maintenance analytics
-
-An educational data application for importing, cleaning and visualizing equipment maintenance records.
-
-**Engineering focus:** data pipelines, SQL queries and accessible business dashboards.
-
-`Python` · `Pandas` · `Flask` · `SQLite`
-
-[Source code](https://github.com/eulogep/Outil-d-Analyse-de-Donn-es-de-Maintenance)
-
-## More from the lab
-
-| Project | Engineering focus |
-| --- | --- |
-| [Adaptive Learning API](https://github.com/eulogep/Plateforme-d-Apprentissage-Adaptatif) | FastAPI, Random Forest, simulated learning experiments |
-| [Intelligent Digital Binder](https://github.com/eulogep/classeur-numerique-intelligent) | OCR, document classification, hybrid storage |
-| [IP Geolocation App](https://github.com/eulogep/IP-Geolocation-App) | Network data enrichment and visualization |
-| [NotebookLM Pipeline](https://github.com/eulogep/Agent-notebooklm) | Python research and editorial automation |
-| [Application Automation](https://github.com/eulogep/Automatisation-de-Candidatures-pour-Alternance) | Repetitive workflow automation |
-
-## Engineering toolkit
-
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,c,react,nextjs,nodejs,express,postgres,mongodb,sqlite,docker,git,github,linux&perline=8" alt="Programming languages, frameworks, databases and engineering tools" />
-
-## How I approach systems
+I build things to understand things. My approach is to observe existing solutions, model the problem, reuse what is suitable, implement, test and document the evidence. I care about explicit data ownership, security, human oversight and learning from failures.
 
 ```text
-Problem → Requirements → Architecture → Implementation
-   ↑                                         ↓
-Feedback ← Evaluation ← Observability ← Verification
+DISCOVER → UNDERSTAND → DESIGN → BUILD
+    ↑                            ↓
+    └────── LEARN ← VERIFY ───────┘
 ```
 
-- **Evidence before claims:** distinguish implemented behavior, experiments and planned features.
-- **One source of truth:** make data ownership and transformations explicit.
-- **Human oversight:** keep consequential AI decisions reviewable.
-- **Security by design:** consider permissions, privacy and failure modes early.
-- **Continuous improvement:** document decisions, test assumptions and preserve rollback paths.
+## 04 / The archive
 
-## Current direction
+[Browse my public repositories](https://github.com/eulogep?tab=repositories) · [Public catalog](docs/catalog.json) · [Design research](docs/design-research.md)
 
-Applied AI and agent orchestration, networks and cybersecurity, industrial data systems, and building useful products with measurable outcomes.
-
-Some repositories are experiments or educational prototypes; others are product projects. Their individual documentation is the best place to inspect scope, limitations and setup.
+The catalog includes experiments, early versions, empty repositories and third-party resources. Presence does not establish original authorship or production readiness. Private project descriptions are based on their documentation; no private application source or configuration is published.
 
 ---
 
-<div align="center">
-
-[GitHub](https://github.com/eulogep) · [LinkedIn](https://www.linkedin.com/in/euloge-junior-mabiala) · [Email](mailto:mabialaeulogejunior@gmail.com)
-
-<img src="./assets/footer-terminal.svg" width="100%" alt="Ideas to code to impact" />
-
-</div>
+**Curiosity is the constant. Technology is the medium.**

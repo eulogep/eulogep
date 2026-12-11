@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">L'Espace des Résidents</title>
+  <desc id="desc">Identité visuelle de la plateforme des résidents</desc>
+  <rect width="1200" height="300" rx="34" fill="#fff"/>
+  <circle cx="150" cy="150" r="108" fill="#ed1b2f"/>
+  <g fill="#fff" transform="translate(150 150) scale(0.9) translate(-160 -150)">
+    <path d="M97 93h106v28h-73v24h64v27h-64v28h76v29H97V93Z"/>
+    <circle cx="222" cy="217" r="12"/>
+  </g>
+  <text x="302" y="138" fill="#121212" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="800" letter-spacing="-2">L'Espace des Résidents</text>
+  <text x="306" y="195" fill="#676767" font-family="Arial, Helvetica, sans-serif" font-size="28">Idées · entraide · événements</text>
+  <path d="M306 221h474" stroke="#ed1b2f" stroke-width="8" stroke-linecap="round"/>
+</svg>
