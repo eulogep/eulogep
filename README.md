@@ -2,77 +2,108 @@
 
 <img src="./assets/terminal-hero.svg" width="100%" alt="Euloge Mabiala — Software Engineering, AI and Automation" />
 
-<p><strong>SOFTWARE ENGINEERING · AI · AUTOMATION</strong></p>
+# Euloge Junior Mabiala
 
-<a href="https://github.com/eulogep?tab=repositories"><img alt="Explore projects" src="https://img.shields.io/badge/%3E_projects-0D1117?style=for-the-badge&logo=github&logoColor=39FFB6&color=16362D" /></a>
-<a href="https://www.linkedin.com/in/euloge-junior-mabiala"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/%3E_connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=40C9FF&color=173444" /></a>
+**AI Systems Builder · Software Engineering · Cybersecurity**
+
+I build software around real problems — from intelligent document workflows to learning systems and interactive products.
+
+[Explore my work](#selected-engineering-projects) · [All repositories](https://github.com/eulogep?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/euloge-junior-mabiala)
 
 </div>
 
-### `> whoami`
+## About me
 
-Computer engineering student building practical systems across **AI, automation, software engineering and security tooling**. I turn ideas into working products, then test, document and improve them.
+I am pursuing a degree in networks and cybersecurity while working on Industry 4.0 projects as an apprentice. My interests sit at the intersection of software engineering, applied AI, automation and secure systems.
 
-<img src="./assets/focus-map.svg" width="100%" alt="Focus areas: AI, software, security and engineering" />
+I care about the entire lifecycle: understanding the problem, designing the architecture, building the product, testing its behavior and learning from its limitations.
 
-### `> selected_work`
+## Selected engineering projects
 
-Four projects, four different engineering challenges. Open a card to inspect the actual repository.
+### 01 — Engineer Learning OS
 
-**01 / Engineer Learning OS**
+<a href="https://github.com/eulogep/Engineer-Learning-OS"><img src="./assets/card-engineer-learning-os-wide.svg" width="100%" alt="Engineer Learning OS" /></a>
 
-<a href="https://github.com/eulogep/Engineer-Learning-OS"><img src="./assets/card-engineer-learning-os-wide.svg" width="100%" alt="Engineer Learning OS: Local-first learning workflows with document grounding, quizzes and skill tracking." /></a>
+A local-first learning workspace designed around evidence of mastery rather than completion percentages. It combines document-grounded exercises, skill tracking and AI tutor integration.
 
-**Challenge:** Learning and revision need evidence, not just generated answers. **Approach:** Local-first learning workflows with document grounding, quizzes and skill tracking.
+**Engineering focus:** local persistence, evidence-based assessment, agent interoperability.
 
-<sub>Next.js · TypeScript · IndexedDB · PDF.js</sub>
+`Next.js` · `TypeScript` · `IndexedDB` · `MCP`
 
-**02 / FaceLens**
+[Source code](https://github.com/eulogep/Engineer-Learning-OS) · [Demo](https://daily-english-mission-ten.vercel.app) · [Video presentation](https://daily-english-mission-ten.vercel.app/presentation)
 
-<a href="https://github.com/eulogep/FaceLens-Moteur-de-Recherche-Biom-trique-Local-Module-de-Scraping"><img src="./assets/card-facelens-wide.svg" width="100%" alt="FaceLens: Self-hosted research workspace for local facial-similarity comparison." /></a>
+### 02 — MatchCV
 
-**Challenge:** Image comparison tools should be controllable and usable locally. **Approach:** Self-hosted research workspace for local facial-similarity comparison.
+An application born from my own job search. It compares a CV with a job description, estimates keyword alignment, adapts application documents and exports PDFs.
 
-<sub>Python · Docker · React · Computer Vision</sub>
+**Engineering focus:** deterministic scoring alongside LLM generation, provider fallback and API design. The score is a heuristic, not a guarantee of recruiter decisions.
 
-**03 / IP Geolocation App**
+`Python` · `FastAPI` · `React` · `LLM integration`
 
-<a href="https://github.com/eulogep/IP-Geolocation-App"><img src="./assets/card-ip-geolocation-wide.svg" width="100%" alt="IP Geolocation App: IP enrichment, mapping and analysis through an API-backed dashboard." /></a>
+[Source code — public V1](https://github.com/eulogep/cv-adaptateur-v.1) · [V1 demo](https://cv-adaptateur-v-1.vercel.app)
 
-**Challenge:** Network data is hard to interpret without an accessible interface. **Approach:** IP enrichment, mapping and analysis through an API-backed dashboard.
+### 03 — Euloge Arcade
 
-<sub>Python · FastAPI · NiceGUI · Docker</sub>
+<a href="https://github.com/eulogep/Euloge-Arcade"><img src="https://raw.githubusercontent.com/eulogep/Euloge-Arcade/main/docs/screenshots/home.jpg" width="100%" alt="Euloge Arcade home screen" /></a>
 
-**04 / Application Automation**
+A browser gaming platform with a discoverable catalog, player progression and an emphasis on authorized game distribution.
 
-<a href="https://github.com/eulogep/Automatisation-de-Candidatures-pour-Alternance"><img src="./assets/card-automation-wide.svg" width="100%" alt="Application Automation: Exploration of workflows that reduce repetitive application tasks." /></a>
+**Engineering focus:** product UX, guest and authenticated state, performance and access control.
 
-**Challenge:** Repetitive application steps consume time. **Approach:** Exploration of workflows that reduce repetitive application tasks.
+`React` · `TypeScript` · `Supabase` · `Tailwind CSS`
 
-<sub>Automation · Web workflows</sub>
+[Source code and screenshots](https://github.com/eulogep/Euloge-Arcade)
 
-<div align="right"><a href="https://github.com/eulogep?tab=repositories"><code>&gt; explore_all_repositories</code></a></div>
+### 04 — Industrial maintenance analytics
 
-### `> toolkit`
+An educational data application for importing, cleaning and visualizing equipment maintenance records.
+
+**Engineering focus:** data pipelines, SQL queries and accessible business dashboards.
+
+`Python` · `Pandas` · `Flask` · `SQLite`
+
+[Source code](https://github.com/eulogep/Outil-d-Analyse-de-Donn-es-de-Maintenance)
+
+## More from the lab
+
+| Project | Engineering focus |
+| --- | --- |
+| [Adaptive Learning API](https://github.com/eulogep/Plateforme-d-Apprentissage-Adaptatif) | FastAPI, Random Forest, simulated learning experiments |
+| [Intelligent Digital Binder](https://github.com/eulogep/classeur-numerique-intelligent) | OCR, document classification, hybrid storage |
+| [IP Geolocation App](https://github.com/eulogep/IP-Geolocation-App) | Network data enrichment and visualization |
+| [NotebookLM Pipeline](https://github.com/eulogep/Agent-notebooklm) | Python research and editorial automation |
+| [Application Automation](https://github.com/eulogep/Automatisation-de-Candidatures-pour-Alternance) | Repetitive workflow automation |
+
+## Engineering toolkit
+
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,c,react,nextjs,nodejs,express,postgres,mongodb,sqlite,docker,git,github,linux&perline=8" alt="Programming languages, frameworks, databases and engineering tools" />
+
+## How I approach systems
+
+```text
+Problem → Requirements → Architecture → Implementation
+   ↑                                         ↓
+Feedback ← Evaluation ← Observability ← Verification
+```
+
+- **Evidence before claims:** distinguish implemented behavior, experiments and planned features.
+- **One source of truth:** make data ownership and transformations explicit.
+- **Human oversight:** keep consequential AI decisions reviewable.
+- **Security by design:** consider permissions, privacy and failure modes early.
+- **Continuous improvement:** document decisions, test assumptions and preserve rollback paths.
+
+## Current direction
+
+Applied AI and agent orchestration, networks and cybersecurity, industrial data systems, and building useful products with measurable outcomes.
+
+Some repositories are experiments or educational prototypes; others are product projects. Their individual documentation is the best place to inspect scope, limitations and setup.
+
+---
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,c,react,nextjs,nodejs,express,postgres,mongodb,sqlite,docker,git,github,linux&perline=8" alt="Python, Java, JavaScript, TypeScript, C, React, Next.js, Node.js, Express, PostgreSQL, MongoDB, SQLite, Docker, Git, GitHub and Linux" />
-</div>
 
-### `> engineering_principles`
-
-<img src="./assets/engineering-signals.svg" width="100%" alt="Engineering principles" />
-
-### `> currently_building`
-
-<img src="./assets/system-status.svg" width="100%" alt="Current engineering projects and areas of learning" />
-
-### `> connect`
-
-<div align="center">
-<a href="https://github.com/eulogep"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-eulogep-0D1117?style=for-the-badge&logo=github&logoColor=39FFB6" /></a>
-<a href="https://www.linkedin.com/in/euloge-junior-mabiala"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Euloge_Mabiala-0D1117?style=for-the-badge&logo=linkedin&logoColor=40C9FF" /></a>
-<a href="mailto:mabialaeulogejunior@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-contact-0D1117?style=for-the-badge&logo=gmail&logoColor=F2B84B" /></a>
-</div>
+[GitHub](https://github.com/eulogep) · [LinkedIn](https://www.linkedin.com/in/euloge-junior-mabiala) · [Email](mailto:mabialaeulogejunior@gmail.com)
 
 <img src="./assets/footer-terminal.svg" width="100%" alt="Ideas to code to impact" />
+
+</div>
