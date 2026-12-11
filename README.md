@@ -1,79 +1,59 @@
-<img src="assets/lab-cover.svg" width="100%" alt="Euloge Independent Lab — The world is my laboratory" />
+<img src="assets/field-notes.svg" width="100%" alt="Euloge Mabiala — Ideas into systems. Six domains in an independent engineering practice." />
 
-# Euloge Junior Mabiala
+<p align="center"><b>Software engineering · Cybersecurity · AI · Industry 4.0</b><br>Networks and cybersecurity student at CY Tech. Industry 4.0 apprentice.<br><a href="https://www.linkedin.com/in/euloge-junior-mabiala">LinkedIn</a> · <a href="mailto:mabialaeulogejunior@gmail.com">Contact</a> · <a href="docs/catalog.json">Repository archive</a></p>
 
-I build things to understand things. Sometimes that means an encrypted vault for AI agents. Sometimes it means a learning platform, a game library or a decentralized voting experiment.
+## 01 / The exhibition
 
-I study networks and cybersecurity at CY Tech and work in Industry 4.0. This is my independent laboratory: a record of questions turned into software.
-
-[Explore the archive](docs/catalog.json) · [LinkedIn](https://www.linkedin.com/in/euloge-junior-mabiala) · [Contact](mailto:mabialaeulogejunior@gmail.com)
-
-## Product gallery
-
-Real interface previews from project documentation. Each product has its own visual identity.
+**Different problems. Different interfaces. One engineering practice.**
 
 <table>
-<tr><td width="50%"><a href="https://cv-adaptateur-v-2.vercel.app"><img src="assets/showcase-matchcv.svg" alt="MatchCV application workspace" width="100%"></a><br><b>MatchCV V2</b> · Private source · Recruitment AI</td><td width="50%"><a href="https://github.com/eulogep/c-tech-archives"><img src="https://raw.githubusercontent.com/eulogep/c-tech-archives/main/docs/assets/dashboard-dark.webp" alt="C-Tech Archives dashboard" width="100%"></a><br><b>C-Tech Archives</b> · Document integrity</td></tr>
-<tr><td><a href="https://github.com/eulogep/Engineer-Learning-OS"><img src="https://raw.githubusercontent.com/eulogep/Engineer-Learning-OS/main/public/screenshots/dashboard.png" alt="Engineer Learning OS dashboard" width="100%"></a><br><b>Engineer Learning OS</b> · Learning systems</td><td><a href="https://github.com/eulogep/Euloge-tv"><img src="https://raw.githubusercontent.com/eulogep/Euloge-tv/main/docs/mjtv-interface-preview.png" alt="MJTV desktop interface" width="100%"></a><br><b>MJTV</b> · Media experience</td></tr>
+<tr><td width="50%"><a href="https://cv-adaptateur-v-2.vercel.app"><img src="assets/showcase-matchcv.svg" alt="Actual MatchCV workspace" width="100%"></a><br><b>01 — MatchCV</b><br><sub>Recruitment AI · Private source</sub><br>Tailor applications without inventing experience.</td><td width="50%"><a href="https://github.com/eulogep/c-tech-archives"><img src="https://raw.githubusercontent.com/eulogep/c-tech-archives/main/docs/assets/dashboard-dark.webp" alt="C-Tech Archives dashboard" width="100%"></a><br><b>02 — C-Tech Archives</b><br><sub>Digital trust · Public source</sub><br>Document integrity and traceability.</td></tr>
+<tr><td><a href="https://github.com/eulogep/Engineer-Learning-OS"><img src="https://raw.githubusercontent.com/eulogep/Engineer-Learning-OS/main/public/screenshots/dashboard.png" alt="Engineer Learning OS dashboard" width="100%"></a><br><b>03 — Engineer Learning OS</b><br><sub>Learning systems · Public source</sub><br>Build knowledge and measure demonstrated mastery.</td><td><a href="https://github.com/eulogep/Euloge-tv"><img src="https://raw.githubusercontent.com/eulogep/Euloge-tv/main/docs/mjtv-interface-preview.png" alt="MJTV desktop interface" width="100%"></a><br><b>04 — MJTV</b><br><sub>Digital culture · Public source</sub><br>Media discovery across web and mobile.</td></tr>
 </table>
 
-## The exhibition / Selected work
+<table>
+<tr><td width="50%"><a href="https://biso-restaurant.eulogejunior.chatgpt.site"><img src="assets/biso-product-flow.svg" alt="Illustrated BISO product journey, not a live screenshot" width="100%"></a><br><b>05 — BISO</b><br><sub>FoodTech · Private source · Product journey illustration</sub><br>Discover local restaurants and their menus.</td><td width="50%"><img src="assets/residence-hub-brand.svg" alt="Residence Hub brand identity" width="100%"><br><b>06 — Residence Hub</b><br><sub>Community technology · Private source · Brand artwork</sub><br>Help residents turn ideas into collective projects.</td></tr>
+</table>
 
-| | Project | What I explore |
-|---|---|---|
-| 01 | [Eulogep Code Vault](https://github.com/eulogep/ECV-Eulogep-Code-Vault) | Encrypted code, policy-gated MCP access, human approval. Alpha; not independently audited. |
-| 02 | [C-Tech Archives](https://github.com/eulogep/c-tech-archives) | Document integrity, traceability, Django and PostgreSQL. |
-| 03 | [Engineer Learning OS](https://github.com/eulogep/Engineer-Learning-OS) | Local-first learning and evidence of mastery. |
-| 04 | [Corrector AI](https://github.com/eulogep/Corrector-ai) | OCR and structured AI feedback with teacher approval. |
-| 05 | [MatchCV](https://github.com/eulogep/cv-adaptateur-v.1) | Job application workflows and heuristic matching. |
-| 06 | [Video Production Kit](https://github.com/eulogep/kit-montage-video) | Local-first agent-assisted media production. |
-| 07 | [MJTV](https://github.com/eulogep/Euloge-tv) / [Mobile](https://github.com/eulogep/euloge-tv-mobile) | Cross-platform media discovery. |
-| 08 | [Euloge Arcade](https://github.com/eulogep/Euloge-Arcade) | Browser games, discovery and progression. |
-| 09 | [Voting DAO](https://github.com/eulogep/dApp-Microservices-Blockchain-Voting-DAO) | Solidity and microservice experiments. |
-| 10 | [Mentor Evolution](https://github.com/eulogep/Mentorbotevolution) | Active recall and adaptive spaced repetition. |
+## 02 / Under the interface
 
-## Inside the laboratory
+The work behind the pixels: security boundaries, data models, automation and verification.
 
-<a href="https://github.com/eulogep/Euloge-Arcade"><img src="https://raw.githubusercontent.com/eulogep/Euloge-Arcade/main/docs/screenshots/home.jpg" width="100%" alt="Euloge Arcade interface" /></a>
+**Trust &amp; security**  
+[ECV — Eulogep Code Vault](https://github.com/eulogep/ECV-Eulogep-Code-Vault) — encrypted code vault and policy-gated MCP access (alpha, not independently audited).  
+CyberSentinel AI — experimental network monitoring and AI-assisted threat analysis (private).  
+Euloge Cloud — infrastructure and security-oriented deployment policies (private).
 
-**Human potential** — [Memorize](https://github.com/eulogep/Memorize) · [Adaptive Learning](https://github.com/eulogep/Plateforme-d-Apprentissage-Adaptatif)
+**Intelligence &amp; human potential**  
+[Corrector AI](https://github.com/eulogep/Corrector-ai) — teacher-reviewed AI-assisted assessment.  
+[Mentor Evolution](https://github.com/eulogep/Mentorbotevolution) — active recall and spaced repetition.  
+Smart Digital Binder 2.0 — OCR and document classification (private).
 
-**Data and systems** — [Maintenance Analytics](https://github.com/eulogep/Outil-d-Analyse-de-Donn-es-de-Maintenance) · [Digital Binder](https://github.com/eulogep/classeur-numerique-intelligent)
+**Decentralization &amp; systems**  
+[Voting DAO](https://github.com/eulogep/dApp-Microservices-Blockchain-Voting-DAO) · [DEX Swap](https://github.com/eulogep/dex-swap-app) · [Maintenance Analytics](https://github.com/eulogep/Outil-d-Analyse-de-Donn-es-de-Maintenance)  
+SemantiX402 — experimental fact-checking and agent micropayments (private).
 
-**Networks and decentralization** — [IP Geolocation](https://github.com/eulogep/IP-Geolocation-App) · [DEX Swap](https://github.com/eulogep/dex-swap-app)
+**Creative engineering &amp; products**  
+[Video Production Kit](https://github.com/eulogep/kit-montage-video) · [Euloge Arcade](https://github.com/eulogep/Euloge-Arcade) · [AlgoLens](https://github.com/eulogep/Algogen)  
+Maurritz Market — local merchant discovery prototype (private).  
+Atlas Media Vault — local-first authorized media library with provenance (private).  
+AlterPilot Evolution — independent adaptation of an existing application automation project (private).
 
-**Creative automation** — [NotebookLM Pipeline](https://github.com/eulogep/Agent-notebooklm) · [AlgoLens](https://github.com/eulogep/Algogen)
+## 03 / Field notes
 
-## Behind the scenes / Private Lab
+I build things to understand things. My approach is to observe existing solutions, model the problem, reuse what is suitable, implement, test and document the evidence. I care about explicit data ownership, security, human oversight and learning from failures.
 
-Not everything I build is open source. These selected projects illustrate work beyond the public repositories. Source code remains private.
+```text
+DISCOVER → UNDERSTAND → DESIGN → BUILD
+    ↑                            ↓
+    └────── LEARN ← VERIFY ───────┘
+```
 
-| Project | Product focus |
-|---|---|
-| **MatchCV — next generation** | AI-assisted application tailoring, evidence-based CV matching and application tracking. [Product preview](https://cv-adaptateur-v-2.vercel.app) |
-| **Residence Hub** | Multi-residence community platform for student ideas, voting and collective activities. |
-| **BISO** | Local restaurant discovery, digital menus and ordering experiences. [Product preview](https://biso-restaurant.eulogejunior.chatgpt.site) |
-| **Maurritz Market** | Local merchant and product discovery marketplace; prototype. |
-| **CyberSentinel AI** | Experimental network monitoring and AI-assisted threat analysis. |
-| **Smart Digital Binder 2.0** | OCR, document classification and intelligent retrieval. |
-| **Euloge Cloud** | Multi-application infrastructure and security-oriented deployment policies. |
-| **Atlas Media Vault** | Local-first media library with provenance tracking for authorized content. |
-| **SemantiX402** | Experimental fact-checking API and agent micropayment integration. |
-| **AlterPilot Evolution** | Independent adaptation of an existing application automation project; human approval before external actions. |
+## 04 / The archive
 
-Descriptions reflect project documentation, not independently verified production readiness. Private source, internal documentation and configuration are not published here.
+[Browse my public repositories](https://github.com/eulogep?tab=repositories) · [Public catalog](docs/catalog.json) · [Design research](docs/design-research.md)
 
-## The archive
-
-The [public repository catalog](docs/catalog.json) includes experiments, early versions, empty repositories and third-party resources. Inclusion is not a claim of original authorship or production readiness.
-
-[Browse all public repositories](https://github.com/eulogep?tab=repositories)
-
-## Engineering DNA
-
-Problem → model → architecture → implementation → evidence → feedback.
-
-I value explicit data ownership, reproducible verification, secure defaults, human oversight and the freedom to explore beyond a single discipline.
+The catalog includes experiments, early versions, empty repositories and third-party resources. Presence does not establish original authorship or production readiness. Private project descriptions are based on their documentation; no private application source or configuration is published.
 
 ---
 
